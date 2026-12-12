@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid82221",
+  "B": "/home/dev/feedback/uid82221",
+  "sha": "3ca73ac79a0d824ba5591364b5e83bc156f2f1fb",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "crowdsecurity",
+    "repo": "crowdsec",
+    "sha": "3ca73ac79a0d824ba5591364b5e83bc156f2f1fb"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "crowdsec",
+    "cloneUrl": "https://github.com/RobertaWilde/crowdsec.git"
+  },
+  "at": "2026-12-12T01:47:25.226Z"
+}
